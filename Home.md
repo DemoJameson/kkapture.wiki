@@ -2,7 +2,7 @@
 
 `.kkapture` is a small tool that produces video+audio captures of apps (usually demos). Unlike OBS Studio, it does not run in realtime; instead, it makes the demos run at a given, fixed framerate you can specify beforehand. In other words, .kkapture can make 60fps video captures of any demo your computer can run, **even if each frame takes several seconds to render**.
 
-how to use it:
+### how to use it:
 1. [download](https://github.com/DemoJameson/kkapture/releases) then start `kkapture.exe`, specify demo (steam version requires creating a file called `steam_appid.txt` with the content `504230` in your celeste folder)
 2. select your codec of choice
 3. check `Seprate encoder thread` (improve performance)
