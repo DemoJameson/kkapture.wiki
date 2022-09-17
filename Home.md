@@ -8,7 +8,7 @@ how to use it:
 3. check `Seprate encoder thread` (improve performance)
 4. hit `kkapture!` run the game
 5. run TAS normally
-6. press `right alt` to close the game when tas finished
+6. press `right alt` to close the game when tas finished, or add `ExitGame` command into tas to force close the game
 7. you will get `Celeste.xx.avi` or `Celeste.mp4 and Celeste.wav` (if you select x264 as encoder)
 8. if you select x264 as encoder, drag and drop the `Celeste.mp4` onto the `tools/combine_mp4+wac_to_mp4.bat` file will merge it with the `Celeste.wav` and output the `Celeste_with_audio.mp4`
 9. done
