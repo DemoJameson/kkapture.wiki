@@ -4,11 +4,12 @@
 
 ### how to use it:
 1. [download](https://github.com/DemoJameson/kkapture/releases) then start `kkapture.exe`, specify demo (steam version requires creating a file called `steam_appid.txt` with the content `504230` in your celeste folder)
-2. select your codec of choice
-3. check `Seprate encoder thread` (improve performance)
-4. hit `kkapture!` run the game
-5. run TAS normally
-6. press `right alt` to close the game when tas finished, or add [ExitGame](https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/master/Docs/Commands.md#exitgame) command into tas to force close the game
-7. you will get `Celeste.xx.avi` or `Celeste.mp4 and Celeste.wav` (if you select x264 as encoder)
-8. if you select x264 as encoder, drag and drop the `Celeste.mp4` onto the `tools/combine_mp4+wac_to_mp4.bat` file will merge it with the `Celeste.wav` and output the `Celeste_with_audio.mp4`
+2. set arguments `--graphics OpenGL` if you are using FNA Celeste.
+3. select your codec of choice
+4. check `Seprate encoder thread` (improve performance)
+5. hit `kkapture!` run the game
+6. run TAS normally
+7. press `right alt` to close the game when tas finished, or add [ExitGame](https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/master/Docs/Commands.md#exitgame) command into tas to force close the game
+8. you will get `Celeste.xx.avi` or `Celeste.mp4 and Celeste.wav` (if you select x264 as encoder)
+9. if you select x264 as encoder, drag and drop the `Celeste.mp4` onto the `tools/combine_mp4+wac_to_mp4.bat` file will merge it with the `Celeste.wav` and output the `Celeste_with_audio.mp4`
 9. done
