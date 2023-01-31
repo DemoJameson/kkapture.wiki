@@ -4,9 +4,9 @@
 
 ### how to use it:
 1. [download](https://github.com/DemoJameson/kkapture/releases) then start `kkapture.exe`, specify demo (steam version requires creating a file called `steam_appid.txt` with the content `504230` in your celeste folder)
-2. set arguments `--graphics OpenGL` if you are using FNA Celeste
-3. select your codec of choice
-4. check `Seprate encoder thread` (improve performance)
+2. add argument `--graphics OpenGL` if you are using FNA Celeste
+3. add argument `--tas path` if you want to play tas at launch
+4. select your codec of choice
 5. hit `kkapture!` run the game
 6. run TAS normally
 7. press `right alt` to close the game when tas finished, or add [ExitGame](https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/master/Docs/Commands.md#exitgame) command into tas to force close the game
