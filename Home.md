@@ -6,12 +6,11 @@
 0. [download and unzip all files](https://github.com/DemoJameson/kkapture/releases), then start `kkapture.exe` or `kkapture64.exe` if your installed .NET 7 Everest
 1. browser `Celeste.exe` at the demo field
 2. creat a file called `steam_appid.txt` with the content `504230` in your celeste folder if you are using Steam Celeste
-3. add argument `--graphics OpenGL` if you are using FNA Celeste
-4. add argument `--tas path` if you want to playback tas at launch
-5. select your codec of choice
-6. hit `kkapture!` run the game, if the game is already running, please close it first
-7. run TAS normally
-8. press `right alt` to close the game when tas finished, or add [ExitGame](https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/master/Docs/Commands.md#exitgame) command into tas to force close the game
-9. you will get `Celeste.xx.avi` or `Celeste.mp4 and Celeste.wav` (if you select x264 as encoder)
-10. if you select x264 as encoder, drag and drop the `Celeste.mp4` onto the `tools/combine_mp4+wac_to_mp4.bat` file will merge it with the `Celeste.wav` and output the `Celeste_with_audio.mp4`
-11. done
+3. add argument `--tas path` if you want to playback tas at launch
+4. select your codec of choice
+5. hit `kkapture!` run the game, if the game is already running, please close it first
+6. run TAS normally
+7. press `right alt` to close the game when tas finished, or add [ExitGame](https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/master/Docs/Commands.md#exitgame) command into tas to force close the game
+8. you will get `Celeste.xx.avi` or `Celeste.mp4 and Celeste.wav` (if you select x264 as encoder)
+9. if you select x264 as encoder, drag and drop the `Celeste.mp4` onto the `tools/combine_mp4+wac_to_mp4.bat` file will merge it with the `Celeste.wav` and output the `Celeste_with_audio.mp4`
+10. done
