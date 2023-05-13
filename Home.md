@@ -3,7 +3,7 @@
 `.kkapture` is a small tool that produces video+audio captures of apps (usually demos). Unlike OBS Studio, it does not run in realtime; instead, it makes the demos run at a given, fixed framerate you can specify beforehand. In other words, .kkapture can make 60fps video captures of any demo your computer can run, **even if each frame takes several seconds to render**.
 
 ### how to use it:
-0. [download and unzip all files](https://github.com/DemoJameson/kkapture/releases), then start `kkapture.exe` or `kkapture64.exe` if your installed .NET 7 Everest
+0. [download and unzip all files](https://github.com/DemoJameson/kkapture/releases), then start `kkapture.exe` or `kkapture64.exe` if your installed .NET Core Everest
 1. browser `Celeste.exe` at the demo field
 2. creat a file called `steam_appid.txt` with the content `504230` in your celeste folder if you are using Steam Celeste
 3. add argument `--tas path` if you want to playback tas at launch
