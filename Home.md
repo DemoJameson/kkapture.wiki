@@ -11,6 +11,6 @@
 5. hit `kkapture!` run the game, if the game is already running, please close it first
 6. run TAS normally
 7. press `right alt` to close the game when tas finished, or add [ExitGame](https://github.com/EverestAPI/CelesteTAS-EverestInterop/blob/master/Docs/Commands.md#exitgame) command into tas to force close the game
-8. you will get `Celeste.xx.avi` or `Celeste.mp4 and Celeste.wav` (if you select x264 as encoder)
+8. you will get `Celeste.xx.avi` or `Celeste.mp4 and Celeste.wav` (if you select x264/ffmpeg as encoder)
 9. if you select x264 as encoder, drag and drop the `Celeste.mp4` onto the `tools/combine_mp4+wac_to_mp4.bat` file will merge it with the `Celeste.wav` and output the `Celeste_with_audio.mp4`
 10. done
