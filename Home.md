@@ -5,7 +5,7 @@
 ### how to use it:
 0. [download and unzip all files](https://github.com/DemoJameson/kkapture/releases), then start `kkapture.exe` or `kkapture64.exe` if your installed .NET Core Everest
 1. browser `Celeste.exe` at the `Application` field
-2. creat a file called `steam_appid.txt` with the content `504230` in your celeste folder if you are using Steam Celeste
+2. create a file called `steam_appid.txt` with the content `504230` in your celeste folder if you are using Steam Celeste
 3. add argument `--tas path` if you want to playback tas at launch
 4. select your codec of choice
 5. hit `kkapture!` run the game, if the game is already running, please close it first
